@@ -1,0 +1,30 @@
+window.config = {
+
+
+  webUrl: "yunshuchuan.66ghz.com",
+  imgReg: "https://img.bbegge.com/",
+  isAdmin: false,
+  cateList: [
+    "全部",
+    "喜剧",
+    "剧情",
+    "动作",
+    "爱情",
+    "科幻",
+    "动画",
+    "悬疑",
+    "惊悚",
+    "恐怖",
+    "犯罪",
+    "音乐",
+    "历史",
+    "战争",
+    "奇幻",
+    "冒险",
+    "灾难",
+    "武侠",
+    "纪录片",
+    "传记",
+    "其他",
+  ],
+};
